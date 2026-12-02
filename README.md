@@ -1,5 +1,7 @@
 # IMALI MCP
 
+[![IMALI-DEFI/imali-mcp-server MCP server](https://glama.ai/mcp/servers/IMALI-DEFI/imali-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/IMALI-DEFI/imali-mcp-server)
+
 Grade your portfolio inside Claude, ChatGPT or any MCP client — from [IMALI](https://imali-defi.com), all your trading in one place.
 
 | Tool | What |
